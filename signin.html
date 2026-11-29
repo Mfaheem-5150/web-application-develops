@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sign in | Medium Clone</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+
+  <body class="bg-yellow-50 text-gray-900 font-sans">
+    <main class="min-h-screen flex items-center justify-center px-4 py-12">
+      <div class="w-full max-w-md">
+
+        <!-- Logo -->
+        <a href="index.html" class="block text-center text-4xl font-bold font-serif mb-8">Medium</a>
+
+        <!-- Sign in card -->
+        <div class="bg-white rounded-2xl shadow-xl border border-gray-100 p-8 md:p-10">
+          <h1 class="text-4xl font-serif text-center">Welcome back.</h1>
+          <p class="mt-2 text-center text-gray-500">Sign in to continue reading.</p>
+
+          <!-- Social sign in buttons -->
+          <div class="mt-8 space-y-3">
+            <a href="index.html" class="flex items-center justify-center gap-3 border border-gray-300 rounded-full py-3 text-sm font-medium hover:bg-gray-100 hover:border-gray-400">
+              <span class="w-6 h-6 rounded-full bg-red-50 text-red-500 font-bold flex items-center justify-center">G</span>
+              Continue with Google
+            </a>
+            <a href="index.html" class="flex items-center justify-center gap-3 border border-gray-300 rounded-full py-3 text-sm font-medium hover:bg-gray-100 hover:border-gray-400">
+              <span class="w-6 h-6 rounded-full bg-blue-50 text-blue-600 font-bold flex items-center justify-center">f</span>
+              Continue with Facebook
+            </a>
+          </div>
+
+          <!-- Divider -->
+          <div class="my-6 flex items-center gap-3 text-sm text-gray-400">
+            <hr class="flex-1 border-gray-200" />
+            <span>or sign in with email</span>
+            <hr class="flex-1 border-gray-200" />
+          </div>
+
+          <!-- Email form -->
+          <form action="index.html" class="space-y-4">
+            <div>
+              <label for="email" class="block text-sm font-medium mb-1">Email</label>
+              <input
+                id="email"
+                type="email"
+                placeholder="you@example.com"
+                class="w-full bg-gray-50 border border-gray-300 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-green-600 focus:bg-white"
+              />
+            </div>
+
+            <div>
+              <label for="password" class="block text-sm font-medium mb-1">Password</label>
+              <input
+                id="password"
+                type="password"
+                placeholder="Enter your password"
+                class="w-full bg-gray-50 border border-gray-300 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-green-600 focus:bg-white"
+              />
+            </div>
+
+            <div class="flex items-center justify-between text-sm">
+              <label class="flex items-center gap-2 text-gray-600">
+                <input type="checkbox" class="rounded border-gray-300" />
+                Remember me
+              </label>
+              <a href="#" class="text-green-700 hover:underline">Forgot password?</a>
+            </div>
+
+            <button class="w-full bg-gray-900 text-white py-3 rounded-full font-medium shadow-md hover:bg-black hover:shadow-lg">
+              Sign in
+            </button>
+          </form>
+
+          <p class="mt-6 text-center text-sm text-gray-600">
+            No account?
+            <a href="#" class="text-green-700 font-bold hover:underline">Create one</a>
+          </p>
+        </div>
+
+        <!-- Below the card -->
+        <p class="mt-6 text-center text-xs text-gray-500">
+          By signing in, you agree to the terms of service and privacy policy.
+        </p>
+        <a href="index.html" class="block mt-3 text-center text-sm text-gray-600 hover:underline">← Back to home</a>
+      </div>
+    </main>
+  </body>
+</html>
